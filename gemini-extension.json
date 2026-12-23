@@ -1,0 +1,10 @@
+{
+  "name": "angelos-routing",
+  "version": "1.0.0",
+  "description": "Plan delivery routes for one or more vans in the UAE.",
+  "mcpServers": {
+    "routing": {
+      "httpUrl": "https://mcp.enaxia.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "angelos-routing",
+  "displayName": "Angelos Routing",
+  "version": "1.0.0",
+  "description": "Plan delivery routes for one or more vans in the UAE.",
+  "author": { "name": "Enaxia", "email": "info@enaxia.com" },
+  "homepage": "https://enaxia.com/solutions/routing/",
+  "repository": "https://github.com/enaxia/angelos-routing",
+  "license": "MIT",
+  "keywords": ["route planner", "vehicle routing", "delivery", "logistics", "fleet", "UAE", "Dubai"],
+  "logo": "assets/logo.png",
+  "mcpServers": "./mcp.json"
+}
